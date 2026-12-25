@@ -7,6 +7,8 @@
 디스코드의 "OOO 플레이 중"에 원하는 게임 이름을 띄우는 Windows용 프로그램입니다.
 설정 파일만 고치면 이름, 문구, 이미지, 버튼을 바꿀 수 있습니다.
 
+![디스코드 프로필에 '내 맘대로 게임'이 플레이 중으로 표시된 화면](images/preview.png)
+
 - 디스코드 앱의 공식 Rich Presence 기능을 사용합니다. 계정 토큰이나 비밀번호가 필요 없습니다.
 - 켜 둔 채로 설정 파일을 저장하면 몇 초 안에 반영됩니다.
 - 디스코드를 껐다 켜면 자동으로 다시 연결합니다.
@@ -53,6 +55,8 @@ Application ID를 넣으세요.
 
 A small Windows program that shows any game name you like in your Discord "Playing ..." status.
 Edit one config file to change the name, text, images and buttons.
+
+![Discord profile showing a custom game name as the current activity](images/preview.png)
 
 - Uses the Discord app's official Rich Presence feature. No account token or password needed.
 - Changes to the config file are applied within seconds, without a restart.
