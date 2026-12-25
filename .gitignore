@@ -1,0 +1,7 @@
+# 개인 설정
+config.toml
+
+__pycache__/
+build/
+dist/
+*.spec
